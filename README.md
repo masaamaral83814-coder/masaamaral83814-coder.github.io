@@ -1,4 +1,4 @@
    nintendo swicth
-   Playstation 
-   Xbox 
+   playstation 
+   xbox 
    pc
